@@ -13,6 +13,15 @@ main{padding:35px 0 65px}.panel{background:linear-gradient(145deg,#18366b,#1c456
 footer{background:#08182f;border-top:3px solid #c49a45;padding:18px 0;color:#cbd8e7;font-size:10px}
 @media(max-width:650px){.nav{min-height:64px}.brand{font-size:12px}.hero{padding:32px 0}.hero p{font-size:11px}.panel{padding:17px}.tiles{grid-template-columns:1fr}.back{font-size:10px}}
 
+/* Personal artist introduction */
+.profile-panel{padding:25px 28px;background:linear-gradient(135deg,#18366b,#1c4566 72%,#204b5c)}
+.profile-heading{display:flex;align-items:center;gap:18px;padding-bottom:17px;border-bottom:1px solid #66829a}
+.profile-heading h2{font:700 25px "Noto Naskh Arabic",serif;color:#f4dfaa;margin:3px 0}
+.profile-role{font-size:12px;color:#a9ded5;font-weight:600}
+.profile-body{max-width:850px;padding-top:13px}
+.profile-body h3{font:700 15px "Noto Naskh Arabic",serif;color:#f1d58d;margin:0 0 5px}
+.profile-body p{font-size:11px;line-height:2.25;color:#e1e8e7;margin:0}
+@media(max-width:650px){.profile-panel{padding:18px}.profile-heading{gap:10px}.profile-heading h2{font-size:22px}.profile-role{font-size:10px}}
 /* Student thesis works gallery */
 .thesis-gallery{padding:28px}
 .section-kicker{font-size:10px;color:#a9ded5;font-weight:700;letter-spacing:.04em}
@@ -33,13 +42,26 @@ footer{background:#08182f;border-top:3px solid #c49a45;padding:18px 0;color:#cbd
 <header><div class="wrap nav"><a class="brand" href="index.html">انجمن علمی هنر اسلامی<small>دانشگاه بیرجند</small></a><button class="lang-toggle" data-language-toggle type="button" aria-label="Switch to English" title="Switch to English">EN</button><a class="back" href="index.html">بازگشت به صفحه اصلی ←</a></div></header>
 <section class="hero"><div class="wrap"><div class="eyebrow">درگاه علمی و فرهنگی انجمن</div><h1>آثار دانشجویان</h1><p>گالری آثار، تجربه‌ها و خلاقیت‌های دانشجویان رشته‌های هنر اسلامی و فرش دانشگاه بیرجند.</p></div></section>
 <main class="wrap">
+<section class="panel profile-panel" aria-labelledby="ehsan-profile-title">
+  <div class="profile-heading">
+    <div class="section-kicker">معرفی هنرمند</div>
+    <div>
+      <h2 id="ehsan-profile-title">احسان محمدی</h2>
+      <div class="profile-role">هنرجو و پژوهشگر هنرهای سنتی و تجسمی ایرانی ـ اسلامی</div>
+    </div>
+  </div>
+  <div class="profile-body">
+    <h3>معرفی</h3>
+    <p>احسان محمدی، فعال در حوزه هنرهای سنتی و تجسمی با توجه ویژه به هنر ایرانی ـ اسلامی، هندسه نقوش و جلوه‌های بصری هنرهای تاریخی ایران است. فعالیت‌های هنری او زمینه‌هایی همچون تذهیب، تشعیر، نگارگری، طراحی نقوش هندسی، طراحی دیجیتال و ترکیب‌بندی‌های تزئینی را در بر می‌گیرد. او با رویکردی مبتنی بر شناخت مبانی و ساختارهای هنر سنتی، به بررسی ظرفیت‌های بصری این هنرها و بازآفرینی آن‌ها در قالب‌های خلاقانه و معاصر می‌پردازد. توجه به جزئیات، تناسبات، هارمونی رنگ و پیوند میان اصالت و نوآوری، از ویژگی‌های مورد توجه در مسیر هنری اوست.</p>
+  </div>
+</section>
 <section class="panel thesis-gallery">
   <div class="section-kicker">پروژه‌های هنری و پژوهشی</div>
   <h2>بخش عملی پایان‌نامه‌های کارشناسی هنر اسلامی</h2>
   <p class="section-intro">گزیده‌ای از آثار عملی دانشجویان که با الهام از میراث تصویری و هنرهای سنتی ایران، در قالب‌هایی معاصر و کاربردی بازآفرینی شده‌اند.</p>
   <div class="work-grid">
     <article class="work-card">
-      <img src="https://drive.google.com/thumbnail?id=1lh1o6SoVxsiUtlQKnTlBuDv-DjrmP34e&sz=w1600" alt="فیگورهای سه‌بعدی الهام‌گرفته از نگارگری ایرانی" loading="lazy">
+      <img src="https://drive.google.com/thumbnail?id=1G1yCPqNCrVQPhRpe0dQyxJpv08-Ah3gv&sz=w1600" alt="فیگورهای سه‌بعدی الهام‌گرفته از نگارگری ایرانی" loading="lazy">
       <div class="work-copy">
         <div class="work-student">محدثه کاهنی</div>
         <h3>بازآفرینی عناصر بصری نگارگری ایرانی در قالب فیگورهای سه‌بعدی</h3>
@@ -48,7 +70,7 @@ footer{background:#08182f;border-top:3px solid #c49a45;padding:18px 0;color:#cbd
       </div>
     </article>
     <article class="work-card">
-      <img src="https://drive.google.com/thumbnail?id=1G1yCPqNCrVQPhRpe0dQyxJpv08-Ah3gv&sz=w1600" alt="جعبه تزئینی با نگاره چوگان‌بازی ایرانی" loading="lazy">
+      <img src="https://drive.google.com/thumbnail?id=1lh1o6SoVxsiUtlQKnTlBuDv-DjrmP34e&sz=w1600" alt="جعبه تزئینی با نگاره چوگان‌بازی ایرانی" loading="lazy">
       <div class="work-copy">
         <div class="work-student">مکرمه آهنی</div>
         <h3>بازآفرینی نگاره چوگان‌بازی ایرانی در طراحی جعبه تزئینی</h3>
