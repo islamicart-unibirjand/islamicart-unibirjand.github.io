@@ -12,12 +12,59 @@ header{background:linear-gradient(100deg,#08182f,#18366b 70%,#245b67);border-bot
 main{padding:35px 0 65px}.panel{background:linear-gradient(145deg,#18366b,#1c4566);border:1px solid #54748a;border-radius:14px;padding:24px;margin-bottom:16px}.panel h2{font:700 22px "Noto Naskh Arabic",serif;color:#f4dfaa;margin:0 0 10px}.panel p{font-size:11px;color:#e1e8e7;margin:0}.empty{margin-top:16px;padding:20px;border:1px dashed #a58b53;border-radius:10px;text-align:center;color:#dce8e5;font-size:11px}.empty strong{display:block;color:#f1d58d;font-size:14px;margin-bottom:5px}.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:15px}.tile{padding:16px;border:1px solid #54748a;border-radius:10px;background:#10264f}.tile b{display:block;color:#f1d58d;font-size:12px}.tile span{font-size:10px;color:#dce8e5}
 footer{background:#08182f;border-top:3px solid #c49a45;padding:18px 0;color:#cbd8e7;font-size:10px}
 @media(max-width:650px){.nav{min-height:64px}.brand{font-size:12px}.hero{padding:32px 0}.hero p{font-size:11px}.panel{padding:17px}.tiles{grid-template-columns:1fr}.back{font-size:10px}}
+
+/* Student thesis works gallery */
+.thesis-gallery{padding:28px}
+.section-kicker{font-size:10px;color:#a9ded5;font-weight:700;letter-spacing:.04em}
+.thesis-gallery h2{margin:5px 0 8px}
+.section-intro{max-width:760px}
+.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.work-card{overflow:hidden;border:1px solid #66829a;border-radius:13px;background:#10264f}
+.work-card:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(260px,.9fr) 1.1fr}
+.work-card img{display:block;width:100%;height:290px;object-fit:cover;background:#0b1c3b}
+.work-card:first-child img{height:100%;min-height:360px}
+.work-copy{padding:18px 20px}
+.work-student{color:#f1d58d;font-size:12px;font-weight:800}
+.work-copy h3{font:700 17px/1.9 "Noto Naskh Arabic",serif;color:#f4dfaa;margin:5px 0 9px}
+.work-copy p{font-size:11px;line-height:2.15;color:#e1e8e7;margin:0}
+.work-mentor{font-size:10px;color:#a9ded5;border-top:1px solid #54748a;margin-top:12px;padding-top:9px}
+@media(max-width:700px){.thesis-gallery{padding:17px}.work-grid{grid-template-columns:1fr}.work-card:first-child{grid-column:auto;display:block}.work-card img,.work-card:first-child img{height:auto;min-height:0;max-height:420px;aspect-ratio:4/3;object-fit:cover}.work-copy{padding:15px}.work-copy h3{font-size:15px}}
 </style><style id="language-style">.lang-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:34px;padding:0 10px;border:1px solid #c49a45;border-radius:7px;background:#18366b;color:#fff;font:700 11px/1 Arial,sans-serif;cursor:pointer;white-space:nowrap}.lang-toggle:hover{background:#39745a}html[lang="en"] body{direction:ltr;text-align:left;font-family:Arial,Helvetica,sans-serif}html[lang="en"] .nav,html[lang="en"] .nav-actions,html[lang="en"] .brand,html[lang="en"] .links,html[lang="en"] .hero-grid,html[lang="en"] .hero-meta,html[lang="en"] .archive-head,html[lang="en"] .episode,html[lang="en"] .contact-grid,html[lang="en"] .footer-main{direction:ltr}html[lang="en"] .back{direction:ltr}html[lang="en"] .episode-info,html[lang="en"] .hero-copy,html[lang="en"] .about-copy{text-align:left}@media(max-width:720px){.lang-toggle{height:32px;min-width:38px;padding:0 8px;font-size:10px}}</style></head><body>
 <header><div class="wrap nav"><a class="brand" href="index.html">انجمن علمی هنر اسلامی<small>دانشگاه بیرجند</small></a><button class="lang-toggle" data-language-toggle type="button" aria-label="Switch to English" title="Switch to English">EN</button><a class="back" href="index.html">بازگشت به صفحه اصلی ←</a></div></header>
 <section class="hero"><div class="wrap"><div class="eyebrow">درگاه علمی و فرهنگی انجمن</div><h1>آثار دانشجویان</h1><p>گالری آثار، تجربه‌ها و خلاقیت‌های دانشجویان رشته‌های هنر اسلامی و فرش دانشگاه بیرجند.</p></div></section>
 <main class="wrap">
-<div class="panel"><h2>نگاهی به خلاقیت دانشجویان</h2><p>این گالری برای نمایش آثار دانشجویان در زمینه نگارگری، تذهیب، تشعیر، طراحی، هنرهای سنتی و تجربه‌های معاصر هنری در نظر گرفته شده است.</p>
-<div class="tiles"><div class="tile"><b>نگارگری و تذهیب</b><span>آثار تصویری و تزیینی</span></div><div class="tile"><b>هنرهای سنتی</b><span>تجربه‌ها و دست‌ساخته‌های هنری</span></div><div class="tile"><b>طرح‌ها و تجربه‌های نو</b><span>ایده‌ها و پروژه‌های خلاق دانشجویی</span></div></div>
-<div class="empty"><strong>گالری آثار به‌زودی تکمیل می‌شود</strong>نمونه آثار پس از دریافت و هماهنگی با صاحبان اثر در این صفحه قرار می‌گیرند.</div></div></main>
+<section class="panel thesis-gallery">
+  <div class="section-kicker">پروژه‌های هنری و پژوهشی</div>
+  <h2>بخش عملی پایان‌نامه‌های کارشناسی هنر اسلامی</h2>
+  <p class="section-intro">گزیده‌ای از آثار عملی دانشجویان که با الهام از میراث تصویری و هنرهای سنتی ایران، در قالب‌هایی معاصر و کاربردی بازآفرینی شده‌اند.</p>
+  <div class="work-grid">
+    <article class="work-card">
+      <img src="https://drive.google.com/thumbnail?id=1G1yCPqNCrVQPhRpe0dQyxJpv08-Ah3gv&sz=w1600" alt="فیگورهای سه‌بعدی الهام‌گرفته از نگارگری ایرانی" loading="lazy">
+      <div class="work-copy">
+        <div class="work-student">محدثه کاهنی</div>
+        <h3>بازآفرینی عناصر بصری نگارگری ایرانی در قالب فیگورهای سه‌بعدی</h3>
+        <p>فیگور حجمی با الهام از نگاره‌های ایرانی که با رویکردی نوآورانه، هنر نگارگری را از قالب دوبعدی به اثری سه‌بعدی و دارای حجم تبدیل کرده است. در این اثر، عناصر تصویری و شخصیت‌پردازی برگرفته از نگارگری سنتی، با بهره‌گیری از تکنیک حجم‌سازی و فضاسازی بازآفرینی شده‌اند. این اثر با ایجاد پیوند میان هنر سنتی و بیان حجمی، امکان درک ملموس‌تر جزئیات، پوشش، فرم و ترکیب‌بندی نگاره‌های ایرانی را فراهم می‌سازد و می‌تواند در فضاهای فرهنگی، آموزشی و نمایشگاهی نیز به‌عنوان اثری دکوراتیو مورد استفاده قرار گیرد.</p>
+        <div class="work-mentor">با راهنمایی علمی و هنری سرکار خانم دکتر عظیمی‌نژاد</div>
+      </div>
+    </article>
+    <article class="work-card">
+      <img src="https://drive.google.com/thumbnail?id=1lh1o6SoVxsiUtlQKnTlBuDv-DjrmP34e&sz=w1600" alt="جعبه تزئینی با نگاره چوگان‌بازی ایرانی" loading="lazy">
+      <div class="work-copy">
+        <div class="work-student">مکرمه آهنی</div>
+        <h3>بازآفرینی نگاره چوگان‌بازی ایرانی در طراحی جعبه تزئینی</h3>
+        <p>جعبه‌ای تزئینی به شکل دایره با الهام از نگارگری ایرانی و با محوریت بازآفرینی صحنه‌ای از مراسم چوگان‌بازی. در نقاشی روی درِ جعبه، صحنه‌ای از سوارکاری و چوگان در کنار عناصر طبیعی همچون درخت، پرندگان، حیوانات، آب و ابرها به تصویر درآمده است. ترکیب‌بندی، رنگ‌پردازی و جزئیات تصویری با بهره‌گیری از ویژگی‌های بصری نگارگری سنتی، جلوه‌ای از فرهنگ و هنر ایرانی را نمایش می‌دهد. این محصول با انتقال روایت تصویری نگارگری به قالبی کاربردی، پیوندی میان هنرهای سنتی و طراحی معاصر ایجاد می‌کند.</p>
+      </div>
+    </article>
+    <article class="work-card">
+      <img src="https://drive.google.com/thumbnail?id=11Cf_lVjYFqL-bFbQSUhpAUyBGo1CNs2u&sz=w1600" alt="ساز سنتی تزئین‌شده با نگارگری ایرانی و نقوش ختایی" loading="lazy">
+      <div class="work-copy">
+        <div class="work-student">فاطمه نارمنجی</div>
+        <h3>بازآفرینی عناصر بصری نگارگری ایرانی بر بدنه ساز سنتی</h3>
+        <p>یک ساز سنتی با الهام از نگارگری ایرانی که سطح بدنه آن با نقوش و عناصر تصویری برگرفته از این هنر تزئین شده است. در این اثر، تصویر یک نوازنده در حال نواختن ساز، در کنار نقوش ختایی با تکنیک تشعیر به تصویر درآمده و با بهره‌گیری از رنگ‌پردازی و ظرافت‌های بصری نگارگری سنتی، ترکیبی هماهنگ از هنرهای تجسمی و موسیقی ایرانی شکل گرفته است. این اثر با انتقال عناصر و شخصیت‌پردازی نگارگری به سطح یک ساز موسیقایی، پیوندی میان هنرهای سنتی و طراحی کاربردی معاصر ایجاد می‌کند.</p>
+      </div>
+    </article>
+  </div>
+</section>
+</main>
 <footer><div class="wrap">انجمن علمی هنر اسلامی دانشگاه بیرجند</div></footer><script src="language.js"></script>
 </body></html>
