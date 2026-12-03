@@ -13,15 +13,6 @@ main{padding:35px 0 65px}.panel{background:linear-gradient(145deg,#18366b,#1c456
 footer{background:#08182f;border-top:3px solid #c49a45;padding:18px 0;color:#cbd8e7;font-size:10px}
 @media(max-width:650px){.nav{min-height:64px}.brand{font-size:12px}.hero{padding:32px 0}.hero p{font-size:11px}.panel{padding:17px}.tiles{grid-template-columns:1fr}.back{font-size:10px}}
 
-/* Personal artist introduction */
-.profile-panel{padding:25px 28px;background:linear-gradient(135deg,#18366b,#1c4566 72%,#204b5c)}
-.profile-heading{display:flex;align-items:center;gap:18px;padding-bottom:17px;border-bottom:1px solid #66829a}
-.profile-heading h2{font:700 25px "Noto Naskh Arabic",serif;color:#f4dfaa;margin:3px 0}
-.profile-role{font-size:12px;color:#a9ded5;font-weight:600}
-.profile-body{max-width:850px;padding-top:13px}
-.profile-body h3{font:700 15px "Noto Naskh Arabic",serif;color:#f1d58d;margin:0 0 5px}
-.profile-body p{font-size:11px;line-height:2.25;color:#e1e8e7;margin:0}
-@media(max-width:650px){.profile-panel{padding:18px}.profile-heading{gap:10px}.profile-heading h2{font-size:22px}.profile-role{font-size:10px}}
 /* Student thesis works gallery */
 .thesis-gallery{padding:28px}
 .section-kicker{font-size:10px;color:#a9ded5;font-weight:700;letter-spacing:.04em}
@@ -29,39 +20,19 @@ footer{background:#08182f;border-top:3px solid #c49a45;padding:18px 0;color:#cbd
 .section-intro{max-width:760px}
 .work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
 .work-card{overflow:hidden;border:1px solid #66829a;border-radius:13px;background:#10264f}
-.work-card:first-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(260px,.9fr) 1.1fr}
+
 .work-card img{display:block;width:100%;height:290px;object-fit:cover;background:#0b1c3b}
-.work-card:first-child img{height:100%;min-height:360px}
+
 .work-copy{padding:18px 20px}
 .work-student{color:#f1d58d;font-size:12px;font-weight:800}
 .work-copy h3{font:700 17px/1.9 "Noto Naskh Arabic",serif;color:#f4dfaa;margin:5px 0 9px}
 .work-copy p{font-size:11px;line-height:2.15;color:#e1e8e7;margin:0}
 .work-mentor{font-size:10px;color:#a9ded5;border-top:1px solid #54748a;margin-top:12px;padding-top:9px}
-@media(max-width:700px){.thesis-gallery{padding:17px}.work-grid{grid-template-columns:1fr}.work-card:first-child{grid-column:auto;display:block}.work-card img,.work-card:first-child img{height:auto;min-height:0;max-height:420px;aspect-ratio:4/3;object-fit:cover}.work-copy{padding:15px}.work-copy h3{font-size:15px}}
+@media(max-width:700px){.thesis-gallery{padding:17px}.work-grid{grid-template-columns:1fr}.work-card img{height:auto;min-height:0;max-height:420px;aspect-ratio:4/3;object-fit:cover}.work-copy{padding:15px}.work-copy h3{font-size:15px}}
 </style><style id="language-style">.lang-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:42px;height:34px;padding:0 10px;border:1px solid #c49a45;border-radius:7px;background:#18366b;color:#fff;font:700 11px/1 Arial,sans-serif;cursor:pointer;white-space:nowrap}.lang-toggle:hover{background:#39745a}html[lang="en"] body{direction:ltr;text-align:left;font-family:Arial,Helvetica,sans-serif}html[lang="en"] .nav,html[lang="en"] .nav-actions,html[lang="en"] .brand,html[lang="en"] .links,html[lang="en"] .hero-grid,html[lang="en"] .hero-meta,html[lang="en"] .archive-head,html[lang="en"] .episode,html[lang="en"] .contact-grid,html[lang="en"] .footer-main{direction:ltr}html[lang="en"] .back{direction:ltr}html[lang="en"] .episode-info,html[lang="en"] .hero-copy,html[lang="en"] .about-copy{text-align:left}@media(max-width:720px){.lang-toggle{height:32px;min-width:38px;padding:0 8px;font-size:10px}}</style></head><body>
 <header><div class="wrap nav"><a class="brand" href="index.html">انجمن علمی هنر اسلامی<small>دانشگاه بیرجند</small></a><button class="lang-toggle" data-language-toggle type="button" aria-label="Switch to English" title="Switch to English">EN</button><a class="back" href="index.html">بازگشت به صفحه اصلی ←</a></div></header>
 <section class="hero"><div class="wrap"><div class="eyebrow">درگاه علمی و فرهنگی انجمن</div><h1>آثار دانشجویان</h1><p>گالری آثار، تجربه‌ها و خلاقیت‌های دانشجویان رشته‌های هنر اسلامی و فرش دانشگاه بیرجند.</p></div></section>
 <main class="wrap">
-<section class="panel profile-panel" aria-labelledby="ehsan-profile-title">
-  <div class="profile-heading">
-    <div class="section-kicker">معرفی هنرمند</div>
-    <div>
-      <h2 id="ehsan-profile-title">احسان محمدی</h2>
-      <div class="profile-role">هنرجو و پژوهشگر هنرهای سنتی و تجسمی ایرانی ـ اسلامی</div>
-    </div>
-  </div>
-  <div class="profile-body">
-    <h3>معرفی</h3>
-    <p>احسان محمدی، فعال در حوزه هنرهای سنتی و تجسمی با توجه ویژه به هنر ایرانی ـ اسلامی، هندسه نقوش و جلوه‌های بصری هنرهای تاریخی ایران است. فعالیت‌های هنری او زمینه‌هایی همچون تذهیب، تشعیر، نگارگری، طراحی نقوش هندسی، طراحی دیجیتال و ترکیب‌بندی‌های تزئینی را در بر می‌گیرد. او با رویکردی مبتنی بر شناخت مبانی و ساختارهای هنر سنتی، به بررسی ظرفیت‌های بصری این هنرها و بازآفرینی آن‌ها در قالب‌های خلاقانه و معاصر می‌پردازد. توجه به جزئیات، تناسبات، هارمونی رنگ و پیوند میان اصالت و نوآوری، از ویژگی‌های مورد توجه در مسیر هنری اوست.</p>
-  </div>
-</section>
-
-<section class="panel" aria-labelledby="ehsan-advisors-title">
-  <div class="section-kicker">راهنمایی و همراهی علمی</div>
-  <h2 id="ehsan-advisors-title">اساتید راهنما</h2>
-  <p>دکتر <a href="professors.html#mohammadamin-hajizadeh">محمدامین حاجی‌زاده</a> · دکتر <a href="professors.html#maryam-aziminezhad">مریم عظیمی‌نژاد</a> · دکتر <a href="professors.html#arezoo-paydarfard">آرزو پایدارفرد</a></p>
-</section>
-
 <section class="panel thesis-gallery" aria-labelledby="ehsan-works-title">
   <div class="section-kicker">گالری اختصاصی احسان محمدی</div>
   <h2 id="ehsan-works-title">آثار هنری</h2>
@@ -71,8 +42,9 @@ footer{background:#08182f;border-top:3px solid #c49a45;padding:18px 0;color:#cbd
       <div class="work-copy">
         <div class="work-student">احسان محمدی</div>
         <h3>تلفیق هندسه نقوش اسلامی و کتیبه‌نگاری کوفی</h3>
+        <div class="work-mentor">ژوژمان هندسه نقوش ۲</div>
         <p>اثری با رویکردی مبتنی بر هندسه هنر اسلامی که در آن نقوش ستاره‌ای و چندضلعی با استفاده از تکرار، تقارن و تناسبات هندسی در کنار ساختار کتیبه‌نگاری کوفی بنایی قرار گرفته‌اند. در این ترکیب، نظم ریاضی نقوش هندسی با ساختار منظم و درهم‌تنیده حروف تلفیق شده و وحدتی بصری میان نوشتار و نقش ایجاد کرده است. بهره‌گیری از طیف رنگی سبز، کرم، طلایی و مشکی، در کنار قاب‌بندی کلاسیک، بر جلوه تزئینی و هویت ایرانی ـ اسلامی اثر تأکید دارد. این اثر تلاشی برای بازنمایی ظرفیت‌های هنر هندسه اسلامی و پیوند میان خوشنویسی، نقوش هندسی و طراحی معاصر در قالب یک تابلو هندسی است.</p>
-        <div class="work-mentor">ژوژمان هندسه نقوش ۲ · استاد: <a href="professors.html#maryam-aziminezhad">دکتر مریم عظیمی‌نژاد</a></div>
+        <div class="work-mentor">استاد: <a href="professors.html#maryam-aziminezhad">دکتر مریم عظیمی‌نژاد</a></div>
       </div>
     </article>
     <article class="work-card">
