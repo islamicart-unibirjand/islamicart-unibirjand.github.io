@@ -733,6 +733,75 @@ footer{background:#08182f;border-top:4px solid #c49a45;color:#e1e8e7}
  .stat,.overview-card,.activity,.digital-card,.highlight,.link-card{box-shadow:0 7px 18px #07162d44}
 }
 
+
+/* چیدمان خلوت‌تر و خواناتر گزارش عملکرد */
+main{background:#10264f}
+.report-hero{padding:34px 0 26px}
+.report-hero .hero-panel{padding:clamp(30px,5vw,58px);border-radius:20px}
+.report-hero h1{font-size:clamp(34px,4vw,52px);margin:10px 0 8px}
+.report-hero p{max-width:720px;font-size:13px;line-height:2.2}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:8px auto 22px}
+.stat{min-height:118px;padding:20px 14px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.stat strong{font-size:34px;line-height:1.4;margin-bottom:5px}
+.stat span{font-size:11px;line-height:1.8}
+main section{padding:48px 0}
+.head{margin:0 0 24px}
+.head h2{font-size:27px;line-height:1.6;margin:5px 0}
+.head p{font-size:11px;line-height:2;margin:0;max-width:680px}
+.kicker{font-size:10px;letter-spacing:.2px}
+.overview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.overview-card{padding:24px 25px;border-radius:14px;box-shadow:none}
+.overview-card h3{font-size:19px;margin:0 0 10px}
+.overview-card p{font-size:11px;line-height:2.25;margin:0}
+.pill-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+.pill{font-size:9px;padding:5px 11px;border-radius:30px}
+.activity-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.activity{position:relative;min-height:0;padding:23px 22px 21px;border-radius:14px;box-shadow:none}
+.activity .num{display:grid;place-items:center;width:38px;height:38px;border-radius:10px;font-size:12px;margin-bottom:15px}
+.activity h3{font-size:17px;line-height:1.7;margin:0 0 8px}
+.activity p{font-size:10px;line-height:2.15;margin:0}
+.activity .count{display:block;margin-top:13px;font-size:10px;font-weight:800}
+.digital{padding:45px 0}
+.digital-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.digital-card{padding:22px;text-align:center;border-radius:14px;box-shadow:none}
+.digital-card strong{display:block;font-size:12px;color:#fff}
+.digital-card b{display:block;font-size:31px;line-height:1.5;margin:7px 0}
+.digital-card small{font-size:9px;line-height:1.8}
+.highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.highlight{padding:23px 25px;border-radius:14px;box-shadow:none}
+.highlight h3{font-size:18px;margin:0 0 12px}
+.highlight ul{margin:0;padding-right:19px}
+.highlight li{font-size:10px;line-height:2.2;padding:3px 0}
+.links-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.link-card{padding:22px;border-radius:14px;display:flex;flex-direction:column;align-items:flex-start;gap:7px;box-shadow:none}
+.link-card strong{font-size:16px}
+.link-card span{font-size:10px;line-height:1.9}
+.link-card a{font-size:10px;font-weight:800;margin-top:8px}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.foot strong{font-size:13px}.foot span,.foot a{font-size:10px}
+@media(max-width:900px){
+ .activity-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .stats{gap:10px}.stat{padding:17px 10px}
+}
+@media(max-width:650px){
+ .report-hero{padding:16px 0 12px}
+ .report-hero .hero-panel{padding:25px 18px}
+ .report-hero h1{font-size:32px}
+ .report-hero p{font-size:10px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin-top:4px}
+ .stat{min-height:98px;padding:13px 8px}
+ .stat strong{font-size:28px}
+ .stat span{font-size:9px}
+ main section{padding:34px 0}
+ .head{margin-bottom:17px}
+ .head h2{font-size:23px}
+ .overview-grid,.activity-grid,.digital-grid,.highlights,.links-grid{grid-template-columns:1fr;gap:11px}
+ .overview-card,.activity,.highlight,.digital-card,.link-card{padding:18px}
+ .activity .num{margin-bottom:10px}
+ .digital-card b{font-size:27px}
+ .foot{justify-content:center;text-align:center;flex-direction:column;gap:8px}
+}
+
 </style>
 </head>
 <body>
